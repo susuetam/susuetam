@@ -1,4 +1,4 @@
-<h1 align="center">Matheus Souza 🦆</h1>
+<h1 align="center">Matheus Souza</h1>
 
 <p align="center">
   Estudante de Ciência da Computação no IBMR · Rio de Janeiro, Brasil
