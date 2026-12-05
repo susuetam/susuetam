@@ -78,8 +78,8 @@ Meu projeto principal é o **Suemari**, um app web de finanças que transforma e
 ## Estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=susuetam&show_icons=true&title_color=A3E635&text_color=E6E6E6&icon_color=A3E635&bg_color=161B22&border_color=A3E635" alt="Estatísticas do GitHub de susuetam" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susuetam&layout=compact&title_color=A3E635&text_color=E6E6E6&bg_color=161B22&border_color=A3E635" alt="Linguagens mais usadas por susuetam" height="165">
+  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api?username=susuetam&show_icons=true&title_color=A3E635&text_color=E6E6E6&icon_color=A3E635&bg_color=161B22&border_color=A3E635" alt="Estatísticas do GitHub de susuetam" height="165">
+  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api/top-langs/?username=susuetam&layout=compact&title_color=A3E635&text_color=E6E6E6&bg_color=161B22&border_color=A3E635" alt="Linguagens mais usadas por susuetam" height="165">
 </p>
 
 ## Atividade no GitHub
