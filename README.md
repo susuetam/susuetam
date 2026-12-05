@@ -22,7 +22,6 @@
 
 ## Sobre mim
 
-<img align="right" src="patolino-coding.png" width="320" alt="Patolino programando">
 
 Olá! Sou o Matheus, 25 anos, estudante de Ciência da Computação e apaixonado por transformar ideias em produtos de verdade.
 
@@ -30,7 +29,6 @@ Eu vibecodo: construo projetos com IA — Claude e Muse — e aprendo na prátic
 
 Meu projeto principal é o **Suemari**, um app web de finanças que transforma economizar em jogo, sozinho ou a dois: pontos, placar, medalhas e o pato Patolino como mascote.
 
-<br clear="all">
 
 ## Tecnologias e ferramentas
 
