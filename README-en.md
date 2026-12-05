@@ -22,7 +22,6 @@
 
 ## About me
 
-<img align="right" src="patolino-coding.png" width="320" alt="Patolino coding">
 
 Hi! I'm Matheus, 25, a Computer Science student who loves turning ideas into real products.
 
@@ -30,7 +29,6 @@ I vibe code: I build projects with AI — Claude and Muse — and learn by doing
 
 My main project is **Suemari**, a finance web app that turns saving money into a game, solo or as a couple: points, leaderboard, medals, and Patolino the duck as mascot.
 
-<br clear="all">
 
 ## Technologies and tools
 
