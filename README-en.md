@@ -78,8 +78,8 @@ My main project is **Suemari**, a finance web app that turns saving money into a
 ## Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api?username=susuetam&show_icons=true&title_color=A3E635&text_color=E6E6E6&icon_color=A3E635&bg_color=161B22&border_color=A3E635" alt="susuetam's GitHub stats" height="165">
-  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api/top-langs/?username=susuetam&layout=compact&title_color=A3E635&text_color=E6E6E6&bg_color=161B22&border_color=A3E635" alt="susuetam's most used languages" height="165">
+  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api?username=susuetam&show_icons=true&title_color=A3E635&text_color=E6E6E6&icon_color=A3E635&bg_color=161B22&border_color=A3E635" alt="susuetam's GitHub stats" height="140">
+  <img src="https://github-readme-stats-amber-seven-87.vercel.app/api/top-langs/?username=susuetam&layout=compact&title_color=A3E635&text_color=E6E6E6&bg_color=161B22&border_color=A3E635" alt="susuetam's most used languages" height="140">
 </p>
 
 ## GitHub activity
